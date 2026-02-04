@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+instance/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database
+database.db
+
+# ML model files
+model.pkl
+vectorizer.pkl
+
+# Environment variables
+.env
